@@ -1,0 +1,18 @@
+{
+  "nome": "Caixa do Salão",
+  "appId": "com.exemplo.caixa",
+  "assinaturaBackup": "caixa-salao",
+  "pastaBackup": "Caixa do Salão",
+  "logo": "",
+  "cores": {
+    "fundo": "#131211",
+    "superficie": "#1c1a18",
+    "superficieAlta": "#262320",
+    "risco": "#35302b",
+    "texto": "#f2ead9",
+    "textoFraco": "#9a938a",
+    "entrada": "#d9a441",
+    "saida": "#c8402f",
+    "saidaTexto": "#e8695a"
+  }
+}

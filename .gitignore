@@ -1,0 +1,11 @@
+node_modules/
+dist/
+android/
+.DS_Store
+*.local
+*:Zone.Identifier
+
+# Assets gerados a partir do seu logo. Cada pessoa gera os seus com `npm run marca`.
+public/marca.png
+recursos/icon*.png
+recursos/splash*.png
